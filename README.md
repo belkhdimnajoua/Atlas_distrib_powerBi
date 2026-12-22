@@ -23,18 +23,7 @@ The dashboard provides a visual overview of sales data through KPIs, charts, and
 - Data Visualization
 - Data Analysis
 
-## Repository Structure
 
-```text
-Atlas-Distrib-PowerBI/
-│
-├── Atlas_Distrib.pbix
-├── Screenshots/
-│   ├── dashboard.png
-│   └── analysis.png
-│
-└── README.md
-```
 
 ##  Dashboard Preview
 <img width="1916" height="959" alt="image" src="https://github.com/user-attachments/assets/3744b3a7-22f4-45ed-b4c1-1e9dfa7f1753" />
