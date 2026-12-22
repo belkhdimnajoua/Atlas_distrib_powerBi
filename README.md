@@ -37,6 +37,9 @@ Atlas-Distrib-PowerBI/
 ```
 
 ##  Dashboard Preview
+<img width="1916" height="959" alt="image" src="https://github.com/user-attachments/assets/3744b3a7-22f4-45ed-b4c1-1e9dfa7f1753" />
+<img width="1792" height="747" alt="image" src="https://github.com/user-attachments/assets/da66c1d2-e949-4da5-8e91-51335e79e230" />
+<img width="1889" height="932" alt="image" src="https://github.com/user-attachments/assets/b00a12f2-bb01-40a5-a3e1-2f18a0c149c2" />
 
 
 
